@@ -15,7 +15,6 @@ struct FrameworkDetailView: View {
     
     var body: some View {
         VStack{
-            DismissButton(isShowing: $isShowing)
             Spacer()
             FrameworkView(framework: framework)
             Text(framework.description)
